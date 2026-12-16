@@ -16,7 +16,7 @@ slack_channels:
 maturity_log:
   - phase: "sandbox"
     date: "2021-11-09T00:00:00Z"
-    issue: "https://github.com/cncf/toc/pull/982" # TODO: AUTO-DETECTED — please verify
+    issue: "https://github.com/cncf/sandbox/issues/227"
   - phase: "incubating"
     date: "2026-11-04T00:00:00Z"
     issue: "https://github.com/cncf/toc/issues/1884"
